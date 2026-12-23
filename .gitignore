@@ -1,0 +1,7 @@
+# Track only the Python sources and repository files in the project root.
+# All other files and directories (including report/, img/ and caches) stay local.
+/*
+!/*.py
+!/.gitignore
+!/README.md
+!/requirements.txt
